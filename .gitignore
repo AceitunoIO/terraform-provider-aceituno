@@ -1,0 +1,6 @@
+/terraform-provider-aceituno
+/dist/
+*.test
+.terraform/
+*.tfstate*
+.DS_Store
